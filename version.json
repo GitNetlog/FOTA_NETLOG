@@ -1,5 +1,5 @@
 {
-  "version": "3.0.2",
-  "url": "https://raw.githubusercontent.com/GitNetlog/FOTA_NETLOG/refs/heads/main/NLv3.0.2.ino.bin",
+  "version": "3.0.3",
+  "url": "https://raw.githubusercontent.com/GitNetlog/FOTA_NETLOG/refs/heads/main/NLv3.0.3.ino.bin",
   "notes": "Iniciando OTA en placa BASE"
 }
